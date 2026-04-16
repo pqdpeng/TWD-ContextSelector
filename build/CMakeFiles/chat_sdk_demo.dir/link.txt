@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/chat_sdk_demo.dir/chatsdkdemo_correct.cpp.o -o chat_sdk_demo  -lai_chat_sdk /usr/lib/x86_64-linux-gnu/libjsoncpp.so /usr/lib/x86_64-linux-gnu/libfmt.so /usr/lib/x86_64-linux-gnu/libspdlog.so /usr/lib/x86_64-linux-gnu/libsqlite3.so /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so 

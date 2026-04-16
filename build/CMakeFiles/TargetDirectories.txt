@@ -1,0 +1,3 @@
+/home/ubuntu/cpp-httplib/ai-model-acess-tech/AIModelAcessTech/build/CMakeFiles/chat_sdk_demo.dir
+/home/ubuntu/cpp-httplib/ai-model-acess-tech/AIModelAcessTech/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/cpp-httplib/ai-model-acess-tech/AIModelAcessTech/build/CMakeFiles/rebuild_cache.dir
